@@ -686,17 +686,19 @@ nav.nav--sticky::after {
   align-self: end;
   letter-spacing: 0.02em;
 }
+
 .services__item {
   display: grid;
   grid-template-columns: clamp(70px, 7vw, 110px) 1fr clamp(100px, 12vw, 180px);
   gap: 2.5rem;
   align-items: start;
-  padding: clamp(2rem, 3vw, 2.8rem) 0;
+  padding: clamp(2rem, 3vw, 2.8rem) 1rem;
   border-bottom: 1px solid rgba(247, 245, 241, 0.07);
   cursor: none;
   position: relative;
   overflow: hidden;
 }
+
 .services__item::before {
   content: "";
   position: absolute;
