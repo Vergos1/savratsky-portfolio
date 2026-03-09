@@ -113,7 +113,7 @@ body.cursor--drag #c-ring {
   transform: translate(-50%, -50%) rotate(45deg);
 }
 
-#pre {
+#preloader {
   position: fixed;
   inset: 0;
   z-index: 9800;
